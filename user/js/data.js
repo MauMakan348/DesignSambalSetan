@@ -1,0 +1,77 @@
+// Data menu contoh prototype. Semua harga dan item adalah data simulasi.
+const MENU_DATA = [
+  {
+    id: "ayam-geprek",
+    name: "Ayam Geprek Sambal Setan",
+    description: "Ayam crispy digeprek dengan sambal setan pedas mantap.",
+    price: 18000,
+    category: "Ayam",
+    spicy: true,
+    image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=70",
+    alt: "Ayam geprek dengan sambal di atas mangkuk",
+  },
+  {
+    id: "ayam-goreng",
+    name: "Ayam Goreng Sambal Bawang",
+    description: "Ayam goreng gurih disiram sambal bawang segar.",
+    price: 17000,
+    category: "Ayam",
+    spicy: true,
+    image: "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=70",
+    alt: "Potongan ayam goreng crispy dengan saus",
+  },
+  {
+    id: "lele-goreng",
+    name: "Lele Goreng Sambal Setan",
+    description: "Lele goreng renyah disajikan dengan sambal setan.",
+    price: 15000,
+    category: "Ikan",
+    spicy: true,
+    image: "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=70",
+    alt: "Ikan goreng dengan sayuran di atas piring",
+  },
+  {
+    id: "bebek-goreng",
+    name: "Bebek Goreng Pedas",
+    description: "Bebek goreng empuk dengan bumbu pedas meresap.",
+    price: 25000,
+    category: "Bebek",
+    spicy: true,
+    image: "https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&w=600&q=70",
+    alt: "Bebek panggang utuh di atas loyang",
+  },
+  {
+    id: "nasi-goreng",
+    name: "Nasi Goreng Setan",
+    description: "Nasi goreng kampung dengan cabai setan.",
+    price: 20000,
+    category: "Tambahan",
+    spicy: true,
+    image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=70",
+    alt: "Nasi goreng di atas piring putih",
+  },
+  {
+    id: "es-teh",
+    name: "Es Teh Manis",
+    description: "Teh manis dingin, penawar pedas paling pas.",
+    price: 5000,
+    category: "Minuman",
+    spicy: false,
+    image: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=70",
+    alt: "Gelas es teh dengan irisan jeruk nipis",
+  },
+  {
+    id: "nasi-putih",
+    name: "Nasi Putih",
+    description: "Nasi putih hangat sebagai pendamping.",
+    price: 4000,
+    category: "Tambahan",
+    spicy: false,
+    image: "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=70",
+    alt: "Semangkuk nasi putih hangat",
+  },
+];
+
+const HERO_IMAGE =
+  "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=900&q=70";
+const IMAGE_FALLBACK = "assets/placeholder.svg";

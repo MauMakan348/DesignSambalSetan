@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Foto menu belum tersedia">
+  <rect width="400" height="300" fill="#FFF4E8"/>
+  <circle cx="200" cy="146" r="62" fill="#B92C22" opacity="0.1"/>
+  <path d="M148 140h104a8 8 0 0 1 8 8 60 60 0 0 1-120 0 8 8 0 0 1 8-8z" fill="#B92C22" opacity="0.85"/>
+  <path d="M160 128c0-12 10-16 10-28M190 126c0-14 12-18 12-32M220 128c0-12 10-16 10-28" stroke="#E8A63E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <text x="200" y="238" text-anchor="middle" font-family="Poppins, sans-serif" font-size="18" font-weight="600" fill="#85766D">Sambal Setan</text>
+</svg>
